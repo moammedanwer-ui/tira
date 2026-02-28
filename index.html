@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIRAZ | The Art of Timeless Elegance</title>
+    <meta name="description"
+        content="TIRAZ: Where heritage meets modern luxury. Discover the world’s finest traditional shawls crafted with unrivaled artistry.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts: Luxury Heritage Pairing -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;600&family=Cinzel:wght@400;700&family=Amiri&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['IBM Plex Sans Arabic', 'sans-serif'],
+                        heading: ['Cinzel', 'serif'],
+                        body: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: '#C5A059',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Drawer & Overlay -->
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="nav-drawer" id="nav-drawer">
+        <div class="drawer-header">
+            <button class="drawer-close-btn" id="drawer-close">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <span class="drawer-logo-text">TIRAZ</span>
+        </div>
+
+        <div class="drawer-content">
+            <ul class="drawer-menu">
+                <li class="drawer-menu-item"><a href="#hero" class="drawer-link">الصفحة الرئيسية</a></li>
+                <li class="drawer-menu-item has-dropdown">
+                    <button class="drawer-dropdown-toggle">
+                        <span class="dropdown-icon">+</span>
+                        <span class="link-text">التشكيلات</span>
+                    </button>
+                    <ul class="drawer-dropdown">
+                        <li><a href="#categories" class="drawer-sub-link">بشمينا (Pashmina)</a></li>
+                        <li><a href="#categories" class="drawer-sub-link">تورما (Turma)</a></li>
+                        <li><a href="#categories" class="drawer-sub-link">شاتوش (Shah-tush)</a></li>
+                    </ul>
+                </li>
+                <li class="drawer-menu-item"><a href="#categories" class="drawer-link">اطلب الآن</a></li>
+            </ul>
+        </div>
+
+        <div class="drawer-footer">
+            <div class="drawer-contact-info">
+                <span>+968 94441554</span>
+                <span>contact@tiraz.sa</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="scrolling-text">
+            <span>توصيل عالمي لجميع الوجهات • جودة لا تضاهى من أفخر أنواع الشيلان • حرفية نبيلة مصممة بدقة لتناسب ذوقك
+                الرفيع • شحن دولي فاخر لجميع دول العالم •&nbsp;</span>
+            <span>توصيل عالمي لجميع الوجهات • جودة لا تضاهى من أفخر أنواع الشيلان • حرفية نبيلة مصممة بدقة لتناسب ذوقك
+                الرفيع • شحن دولي فاخر لجميع دول العالم •&nbsp;</span>
+        </div>
+    </div>
+
+    <!-- Horizontal Navigation -->
+    <nav class="nav-horizontal">
+        <div class="nav-container-horizontal">
+            <!-- Left: Logo -->
+            <div class="nav-brand">
+                <a href="#" class="brand-text">TIRAZ</a>
+                <a href="javascript:void(0)" class="nav-cta-mini" onclick="openSizeModal()">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                    <span>اختار شالك</span>
+                </a>
+            </div>
+
+            <!-- Header Cleanup: Removed stylized icons, links, and order now button for minimalist boutique look -->
+
+            <!-- Mobile Toggle / Desktop Dots Menu (Three Points) -->
+            <div class="nav-mobile-toggle" id="mobile-menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="1.5"></circle>
+                    <circle cx="12" cy="5" r="1.5"></circle>
+                    <circle cx="12" cy="19" r="1.5"></circle>
+                </svg>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cinematic Hero Section -->
+    <section id="hero" class="hero-cinematic">
+        <div class="hero-bg-dark">
+            <img src="assets/hero-tiraz.png" alt="Tiraz Luxury Shawls">
+            <div class="hero-overlay-dark"></div>
+        </div>
+
+        <div class="hero-layout-minimal">
+            <!-- Location Pin as a centered eyebrow -->
+            <div class="hero-location-pin-minimal">
+
+            </div>
+
+            <div class="hero-center-message">
+                <h1 class="hero-minimal-title">TIRAZ</h1>
+                <p class="hero-minimal-subtitle">Specialists in the Finest Collection of Shawls</p>
+            </div>
+
+            <!-- Bottom: Refined Scroll Indicator -->
+            <div class="scroll-ind-minimal">
+                <span class="scroll-text-luxury">S C R O L L</span>
+                <div class="marker-line-minimal"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Tiraz? (Brand Philosophy) -->
+    <section id="about" aria-labelledby="about-heading">
+        <div class="container centered">
+
+            <h2 id="about-heading" class="section-headline" style="font-weight: 400;">لماذا طراز؟</h2>
+            <p class="brand-statement">
+                الوجهة الأولى للأناقة الخالدة. نقدم ملاذاً متكاملاً للموضة العصرية المشبعة بالفخامة التقليدية، دمجاً بين
+                الأصالة التاريخية والرقي المعاصر.
+            </p>
+        </div>
+    </section>
+
+    <!-- Excellence Grid (Key USPs) -->
+    <section id="features" aria-labelledby="features-heading">
+        <div class="container">
+            <h2 id="features-heading" class="visually-hidden">مميزات طراز</h2>
+            <div class="grid-3-luxury">
+                <div class="feature-card-boutique">
+                    <div class="feature-icon-circle" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="M21 12c0 1.2-4.03 6-9 6s-9-4.8-9-6c0-1.2 4.03-6 9-6s9 4.8 9 6Z"></path>
+                            <path d="M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"></path>
+                        </svg>
+                    </div>
+                    <h3 style="font-weight: 600;">توصيل عالمي</h3>
+                    <p>خدمات شحن دولية فاخرة تصل إلى جميع الوجهات حول العالم.</p>
+                </div>
+                <div class="feature-card-boutique">
+                    <div class="feature-icon-circle" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="m12 3 1.912 5.886h6.19l-5.007 3.638 1.912 5.886L12 14.772l-5.007 3.638 1.912-5.886-5.007-3.638h6.19L12 3z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 style="font-weight: 600;">جودة لا تضاهى</h3>
+                    <p>تشكيلة مختارة من أفخر أنواع الشيلان الأصلية المنسوجة بعناية.</p>
+                </div>
+                <div class="feature-card-boutique">
+                    <div class="feature-icon-circle" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path d="m14 7-5 5 5 5"></path>
+                            <path d="M14 12H5"></path>
+                        </svg>
+                    </div>
+                    <h3 style="font-weight: 600;">حرفية نبيلة</h3>
+                    <p>أكثر من مجرد رداء؛ كل قطعة هي تحفة فنية مصممة بدقة لتناسب ذوقك الرفيع.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shawl Categories Gallery -->
+    <!-- Curated Gallery (Product Spotlight) -->
+    <section id="categories" class="section">
+        <div class="container">
+            <div class="grid-3-luxury">
+                <!-- Pashmina Collection -->
+                <div class="category-card-editorial group">
+                    <div class="card-image-wrap">
+                        <img src="assets/pashmina.png" alt="بشمينا" class="card-img">
+                        <div class="card-overlay-gradient"></div>
+                        <div class="inner-frame"></div>
+                    </div>
+                    <div class="card-content-editorial">
+                        <span class="card-subtitle-heritage">AUTHENTIC HERITAGE</span>
+                        <h3 class="card-title-main">PASHMINA / <span class="lang-ar">بشمينا</span></h3>
+                        <div class="card-divider"></div>
+                        <a href="https://wa.me/96894441554?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B7%D8%B1%D8%A7%D8%B2%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B4%D9%85%D9%8A%D9%86%D8%A7."
+                            class="inquire-now-btn" target="_blank">INQUIRE NOW</a>
+                    </div>
+                </div>
+
+                <!-- Turma Collection -->
+                <div class="category-card-editorial group">
+                    <div class="card-image-wrap">
+                        <img src="assets/turma.png" alt="تورما" class="card-img">
+                        <div class="card-overlay-gradient"></div>
+                        <div class="inner-frame"></div>
+                    </div>
+                    <div class="card-content-editorial">
+                        <span class="card-subtitle-heritage">AUTHENTIC HERITAGE</span>
+                        <h3 class="card-title-main">TURMA / <span class="lang-ar">تورما</span></h3>
+                        <div class="card-divider"></div>
+                        <a href="https://wa.me/96894441554?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B7%D8%B1%D8%A7%D8%B2%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%85%D8%A7."
+                            class="inquire-now-btn" target="_blank">INQUIRE NOW</a>
+                    </div>
+                </div>
+
+                <!-- Shah-tush Collection -->
+                <div class="category-card-editorial group">
+                    <div class="card-image-wrap">
+                        <img src="assets/shahtush.png" alt="شاتوش" class="card-img">
+                        <div class="card-overlay-gradient"></div>
+                        <div class="inner-frame"></div>
+                    </div>
+                    <div class="card-content-editorial">
+                        <span class="card-subtitle-heritage">AUTHENTIC HERITAGE</span>
+                        <h3 class="card-title-main">SHAH-TUSH / <span class="lang-ar">شاتوش</span></h3>
+                        <div class="card-divider"></div>
+                        <a href="https://wa.me/96894441554?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%B7%D8%B1%D8%A7%D8%B2%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%AA%D9%88%D8%B4."
+                            class="inquire-now-btn" target="_blank">INQUIRE NOW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-boutique">
+        <div class="container footer-grid-luxury">
+            <!-- Social Links -->
+            <div class="footer-social-boutique">
+                <a href="#" class="social-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg></a>
+                <a href="#" class="social-icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-13.1 8.38 8.38 0 0 1 3.8.9L21 3z">
+                        </path>
+                    </svg></a>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="footer-contact-boutique">
+                <div class="contact-item">
+                    <span>+968 94441554</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                </div>
+                <div class="contact-item">
+                    <span>contact@tiraz.sa</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Brand Philosophy & Copyright -->
+            <div class="footer-statement-boutique">
+                <p>نرتقي بحضورك، تحفة فنية تلو الأخرى.</p>
+                <div class="copyright-soft">© 2026 طراز. جميع الحقوق محفوظة.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Why Tiraz Section (Previously defined) -->
+
+    <!-- Find Your Ideal Shawl Modal -->
+    <div id="size-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSizeModal()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-header">
+                <h2 class="modal-title">اختار شالك</h2>
+                <p class="modal-subtitle">أدخل بياناتك للحصول على استشارة فورية</p>
+                <div class="modal-divider"></div>
+            </div>
+            <form id="size-form" class="modal-form">
+                <div class="form-group">
+                    <label for="height">الطول (سم)</label>
+                    <input type="number" id="height" name="height" min="100" max="200" placeholder="مثال: 175" required>
+                </div>
+                <div class="form-group">
+                    <label for="weight">الوزن (كجم)</label>
+                    <input type="number" id="weight" name="weight" min="30" max="200" placeholder="مثال: 75" required>
+                </div>
+                <button type="submit" class="modal-submit-btn">
+                    <span>استكمال الطلب</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
